@@ -1,19 +1,20 @@
-const John = { height: 185 };
-const Mark = John;
+const John = { height: 185 }
+const Mark = John
 
-Mark.height = 178;
+Mark.height = 178
 
-console.log(John.height); // --->
+console.log(John.height) // --->
 
 // ------------------------------- //
 // ------------------------------- //
 // ------------------------------- //
 
-let name = "John";
+let name = 'John'
 
 function changeIdentity(person) {
-  person = "Sarah";
+  person = 'Sarah'
 }
 
-changeIdentity(name);
-console.log(name); // --->
+changeIdentity(name)
+
+console.log(name) // --->

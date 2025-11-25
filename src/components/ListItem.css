@@ -1,0 +1,14 @@
+.item {
+  display: flex;
+  padding: 8px 16px;
+  border-radius: 8px;
+  gap: 4px;
+}
+
+.item-hovered {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.children {
+  padding-left: 32px;
+}
