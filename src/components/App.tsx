@@ -1,4 +1,4 @@
-import { Sidebar } from "./Sidebar";
+import { Sidebar } from './Sidebar'
 
 function App() {
   return (
@@ -6,7 +6,7 @@ function App() {
       <Sidebar />
       <div className="background" />
     </div>
-  );
+  )
 }
 
-export default App;
+export default App

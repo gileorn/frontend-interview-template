@@ -3,20 +3,20 @@
 // -->
 
 setTimeout(() => {
-  console.log("Frodo");
+  console.log('Frodo')
   Promise.resolve().then(() => {
-    console.log("Legolas");
-  });
-}, 0);
+    console.log('Legolas')
+  })
+}, 0)
 
-console.log("Gandalf");
+console.log('Gandalf')
 
 new Promise((resolve) => {
-  console.log("Aragorn");
+  console.log('Aragorn')
   setTimeout(() => {
-    console.log("Gimli");
-    resolve();
-  }, 0);
+    console.log('Gimli')
+    resolve()
+  }, 0)
 }).then(() => {
-  console.log("Sam");
-});
+  console.log('Sam')
+})
